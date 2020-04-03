@@ -1,7 +1,7 @@
 # ZooKeeper
 ## Contexte
 Projet pour les cours Java EE et Qualité logiciel.
-Équipe (dlm3-a) : Vincent Rubin, Félix Cortès
+Équipe (dlm3-a) : Vincent Rubin, Félix Cortès, Faga Davide
 # But du projet
 Ce projet a pour but de créer une application en java EE pour la gestion d’un zoo. Les employés du zoo peuvent se connecter sur l’application pour effectuer diverses actions en fonction de leur rôle dans l’entreprise.
  Il y a trois types d’utilisateurs :
